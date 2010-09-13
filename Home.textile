@@ -1,1 +1,1 @@
-erm what
+This version of QMPDClient contains yet unmerged (due to author's lack of time) patches made by me (yet).
