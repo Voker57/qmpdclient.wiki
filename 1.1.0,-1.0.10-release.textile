@@ -1,0 +1,18 @@
+This release features:
+
+Changes in 1.1.х:
+
+* Last.Fm scrobbler
+
+Changes both in 1.1.x and 1.0.x:
+
+* Fixed dynamic playlist issues
+* New Oxygen-ne iconset
+* Lyrics' display from lyricwiki.org
+* 'The' in artists' names is ignored when sorting
+* Cover art shown in track info and in notification
+* Cover art is resized on display
+
+Tarballs: "1.1.0":http://dump.bitcheese.net/files/qmpdclient-ne-1.0.10.tar.bz2, "1.0.10":http://dump.bitcheese.net/files/qmpdclient-ne-1.1.0.tar.bz2
+
+Git repository is still "here":http://github.com/Voker57/qmpdclient-ne/tree.
