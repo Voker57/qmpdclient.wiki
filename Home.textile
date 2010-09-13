@@ -4,6 +4,8 @@ Currently features:
 * Last.Fm track submissions
 * Bug fixes
 
+[[Screenshots]]
+
 This repo is mirror of "this one":http://git.bitcheese.net/?a=summary&p=qmpdclient-ne, updated -daily- continuously. Another mirror is at "gitorious":http://gitorious.org/projects/qmpdclient-ne/repos/mainline.
 
 Bug tracker is available at "Assembla":http://www.assembla.com/spaces/qmpdclient-ne/tickets.
