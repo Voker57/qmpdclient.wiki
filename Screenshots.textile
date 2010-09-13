@@ -1,0 +1,5 @@
+h2. QMPDClient-ne 1.1.0
+
+!http://dump.bitcheese.net/images/thumbs/note33.png!:http://dump.bitcheese.net/images/note33.png
+
+!http://dump.bitcheese.net/images/thumbs/note34.png!:http://dump.bitcheese.net/images/note34.png
