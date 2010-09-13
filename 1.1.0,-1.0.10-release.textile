@@ -12,6 +12,7 @@ Changes both in 1.1.x and 1.0.x:
 * 'The' in artists' names is ignored when sorting
 * Cover art shown in track info and in notification
 * Cover art is resized on display
+* Jumping to current track in library
 
 Tarballs: "1.1.0":http://dump.bitcheese.net/files/qmpdclient-ne-1.0.10.tar.bz2, "1.0.10":http://dump.bitcheese.net/files/qmpdclient-ne-1.1.0.tar.bz2
 
