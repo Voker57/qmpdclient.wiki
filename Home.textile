@@ -1,1 +1,9 @@
-This version of QMPDClient contains yet unmerged (due to author's lack of time) patches made by me (yet).
+This version of QMPDClient contains yet unmerged (due to author's lack of time) patches made by community.
+Currently features:
+* Lyrics display from "lyricwiki":http://lyricwiki.org
+* Last.Fm track submissions
+* Bug fixes
+
+This repo is mirror of "this one":http://git.bitcheese.net/?a=summary&p=qmpdclient-ne, updated daily. Another mirror is at "gitorious":http://gitorious.org/projects/qmpdclient-ne/repos/mainline.
+
+To elaborate, fork the repo, make your changes there and send me a pull request.
