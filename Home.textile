@@ -1,1 +1,1 @@
-See http://bitcheese.net/QMPDClient.
+"Wiki pages here":http://bitcheese.net/QMPDClient
